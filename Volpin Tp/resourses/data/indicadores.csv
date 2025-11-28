@@ -1,0 +1,11 @@
+id,nombre,descripcion,tipo,unidadMedida,valorObjetivo,valorActual,procesoId,fechaUltimaMedicion
+IND001,Satisfaccion Cliente,Medicion de satisfaccion general de clientes,EFICIENCIA,m,90,85,P002,2025-09-30
+IND002,Tasa No Conformidades,Porcentaje de no conformidades detectadas,CALIDAD,m,2,1.5,P002,2025-09-30
+IND003,Cumplimiento Entregas,Entregas realizadas a tiempo,EFICIENCIA,m,95,92,P004,2025-09-30
+IND004,Productividad Operativa,Ratio de productividad del area operativa,EFICIENCIA,ratio,1.25,1.18,P004,2025-09-30
+IND005,Eficiencia Procesos,Eficiencia general de procesos,EFICIENCIA,m,85,82,P001,2025-09-30
+IND006,Tiempo Respuesta Quejas,Dias promedio de respuesta a quejas,CALIDAD,dias,3,2.8,P002,2025-09-30
+IND007,Capacitacion Personal,Horas anuales de capacitacion por empleado,DESARROLLO,horas,40,38,P006,2025-09-30
+IND008,Auditorias Completadas,Total de auditorias realizadas en el periodo,CALIDAD,unidades,12,10,P002,2025-09-30
+IND009,Reduccion Desperdicios,Porcentaje de reduccion de desperdicios,EFICIENCIA,m,15,13,P004,2025-09-30
+IND010,Rotacion Personal,Tasa anual de rotacion de personal,DESARROLLO,m,10,8,P006,2025-09-30
